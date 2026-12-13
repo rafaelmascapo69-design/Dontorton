@@ -1,0 +1,7 @@
+{
+  "appId": "com.tortoneadas.dontorton",
+  "appName": "Don Tortón",
+  "webDir": "www",
+  "backgroundColor": "#000000",
+  "android": { "allowMixedContent": true }
+}
